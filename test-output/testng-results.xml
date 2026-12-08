@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-17T17:24:11 IST" name="Default suite" finished-at="2026-11-17T17:28:27 IST" duration-ms="256095">
+    <groups>
+    </groups>
+    <test started-at="2026-11-17T17:24:11 IST" name="Default test" finished-at="2026-11-17T17:28:27 IST" duration-ms="256095">
+      <class name="Masters.GltsFeeMaster">
+        <test-method is-config="true" signature="setUpSuite()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:24:11 IST" name="setUpSuite" finished-at="2026-11-17T17:24:16 IST" duration-ms="4764" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpSuite -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:24:16 IST" name="setup" finished-at="2026-11-17T17:24:16 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test01_AddValidFee()[pri:1, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:24:16 IST" name="test01_AddValidFee" description="1.1 Add Fee with Valid Data" finished-at="2026-11-17T17:24:41 IST" duration-ms="25192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test01_AddValidFee -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:24:41 IST" name="tearDown" finished-at="2026-11-17T17:24:47 IST" duration-ms="6079" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="test02_AddAlreadyExistingFee()[pri:2, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:24:47 IST" name="test02_AddAlreadyExistingFee" description="1.2 Add Fee with Duplicate Data Rejection" finished-at="2026-11-17T17:25:01 IST" duration-ms="14350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test02_AddAlreadyExistingFee -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:24:47 IST" name="setup" finished-at="2026-11-17T17:24:47 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:25:01 IST" name="tearDown" finished-at="2026-11-17T17:25:07 IST" duration-ms="6025" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="test03_AddBlankFee()[pri:3, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:25:07 IST" name="test03_AddBlankFee" description="1.3 Mandatory Blank Field Validation" finished-at="2026-11-17T17:25:17 IST" duration-ms="10115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test03_AddBlankFee -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:25:07 IST" name="setup" finished-at="2026-11-17T17:25:07 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:25:17 IST" name="tearDown" finished-at="2026-11-17T17:25:23 IST" duration-ms="6041" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="test04_EditFeeFreshData()[pri:4, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:25:23 IST" name="test04_EditFeeFreshData" description="2.1 Edit Fee with Fresh Data" finished-at="2026-11-17T17:25:36 IST" duration-ms="12560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test04_EditFeeFreshData -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:25:23 IST" name="setup" finished-at="2026-11-17T17:25:23 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:25:36 IST" name="tearDown" finished-at="2026-11-17T17:25:42 IST" duration-ms="6085" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="test05_EditFeeDuplicateData()[pri:5, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:25:42 IST" name="test05_EditFeeDuplicateData" description="2.2 Edit Fee with Duplicate Data Rejection" finished-at="2026-11-17T17:25:50 IST" duration-ms="7449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test05_EditFeeDuplicateData -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:25:42 IST" name="setup" finished-at="2026-11-17T17:25:42 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:25:50 IST" name="tearDown" finished-at="2026-11-17T17:25:56 IST" duration-ms="6029" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="test06_VerifyPaginationNavigation()[pri:6, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:25:56 IST" name="test06_VerifyPaginationNavigation" description="3. Pagination Testing: Next, Previous, First &amp; Last Page" finished-at="2026-11-17T17:26:02 IST" duration-ms="6643" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test06_VerifyPaginationNavigation -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:25:56 IST" name="setup" finished-at="2026-11-17T17:25:56 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:26:02 IST" name="tearDown" finished-at="2026-11-17T17:26:08 IST" duration-ms="6024" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="test07_ChangePaginationCountAndVerify()[pri:7, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:26:08 IST" name="test07_ChangePaginationCountAndVerify" description="4. Change Pagination Count Options and Verify Listing" finished-at="2026-11-17T17:26:14 IST" duration-ms="5910" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test07_ChangePaginationCountAndVerify -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:26:08 IST" name="setup" finished-at="2026-11-17T17:26:08 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:26:14 IST" name="tearDown" finished-at="2026-11-17T17:26:20 IST" duration-ms="6068" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:26:20 IST" name="setup" finished-at="2026-11-17T17:26:20 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test08_VerifyAllColumnFilters()[pri:8, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:26:20 IST" name="test08_VerifyAllColumnFilters" description="5. All Column Filter Testing: Individual, Multiple &amp; Clear" finished-at="2026-11-17T17:27:09 IST" duration-ms="48890" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test08_VerifyAllColumnFilters -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:27:09 IST" name="tearDown" finished-at="2026-11-17T17:27:15 IST" duration-ms="6018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="test09_VerifyColumnFilterWithExport()[pri:9, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:27:15 IST" name="test09_VerifyColumnFilterWithExport" description="6. All Column Filter with Export Verification" finished-at="2026-11-17T17:27:33 IST" duration-ms="17375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test09_VerifyColumnFilterWithExport -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:27:15 IST" name="setup" finished-at="2026-11-17T17:27:15 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:27:33 IST" name="tearDown" finished-at="2026-11-17T17:27:39 IST" duration-ms="6027" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="test10_VerifySearchFunctionality()[pri:10, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:27:39 IST" name="test10_VerifySearchFunctionality" description="7. Search Functionality: Valid, Invalid, Partial, Case, Spaces &amp; Reset" finished-at="2026-11-17T17:27:55 IST" duration-ms="16288" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test10_VerifySearchFunctionality -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:27:39 IST" name="setup" finished-at="2026-11-17T17:27:39 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:27:55 IST" name="tearDown" finished-at="2026-11-17T17:28:01 IST" duration-ms="6030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:28:01 IST" name="setup" finished-at="2026-11-17T17:28:01 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test11_VerifyCreatedAndUpdatedDateFilters()[pri:11, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:28:01 IST" name="test11_VerifyCreatedAndUpdatedDateFilters" description="8. Created Date and Updated Date Filter Testing with Today&#039;s Date" finished-at="2026-11-17T17:28:21 IST" duration-ms="19655" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test11_VerifyCreatedAndUpdatedDateFilters -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:28:21 IST" name="tearDown" finished-at="2026-11-17T17:28:27 IST" duration-ms="6049" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDownSuite()[pri:0, instance:Masters.GltsFeeMaster@7770f470]" started-at="2026-11-17T17:28:27 IST" name="tearDownSuite" finished-at="2026-11-17T17:28:27 IST" duration-ms="320" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownSuite -->
+      </class> <!-- Masters.GltsFeeMaster -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

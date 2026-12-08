@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="Masters.CardMasters"/>
+      <class name="Masters.workflowMaster"/>
+      <class name="Masters.Jurisdiction_master"/>
+      <class name="Masters.SLAMaster"/>
+      <class name="Masters.RequirementMaster"/>
+      <class name="Masters.Organization_location_msters"/>
+      <class name="Masters.BankMasters"/>
+      <class name="Masters.VendorMaster"/>
+      <class name="Masters.GltsFeeMaster"/>
+      <class name="Masters.SACcodeMasters"/>
+      <class name="Masters.GSTNTDSmasters"/>
+      <class name="Masters.DocumentMasters"/>
+      <class name="Masters.Country_Group_masters"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

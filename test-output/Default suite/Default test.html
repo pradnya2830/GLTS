@@ -1,0 +1,135 @@
+<html>
+<head>
+<title>TestNG:  Default test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Default test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>11/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Nov 17 17:24:11 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>256 seconds (256095 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='Masters.GltsFeeMaster.test03_AddBlankFee()'><b>test03_AddBlankFee</b><br>Test class: Masters.GltsFeeMaster<br>Test method: 1.3 Mandatory Blank Field Validation</td>
+<td></td>
+<td>10</td>
+<td>Masters.GltsFeeMaster@7770f470</td></tr>
+<tr>
+<td title='Masters.GltsFeeMaster.test05_EditFeeDuplicateData()'><b>test05_EditFeeDuplicateData</b><br>Test class: Masters.GltsFeeMaster<br>Test method: 2.2 Edit Fee with Duplicate Data Rejection</td>
+<td></td>
+<td>7</td>
+<td>Masters.GltsFeeMaster@7770f470</td></tr>
+<tr>
+<td title='Masters.GltsFeeMaster.test11_VerifyCreatedAndUpdatedDateFilters()'><b>test11_VerifyCreatedAndUpdatedDateFilters</b><br>Test class: Masters.GltsFeeMaster<br>Test method: 8. Created Date and Updated Date Filter Testing with Today's Date</td>
+<td></td>
+<td>19</td>
+<td>Masters.GltsFeeMaster@7770f470</td></tr>
+<tr>
+<td title='Masters.GltsFeeMaster.test02_AddAlreadyExistingFee()'><b>test02_AddAlreadyExistingFee</b><br>Test class: Masters.GltsFeeMaster<br>Test method: 1.2 Add Fee with Duplicate Data Rejection</td>
+<td></td>
+<td>14</td>
+<td>Masters.GltsFeeMaster@7770f470</td></tr>
+<tr>
+<td title='Masters.GltsFeeMaster.test07_ChangePaginationCountAndVerify()'><b>test07_ChangePaginationCountAndVerify</b><br>Test class: Masters.GltsFeeMaster<br>Test method: 4. Change Pagination Count Options and Verify Listing</td>
+<td></td>
+<td>5</td>
+<td>Masters.GltsFeeMaster@7770f470</td></tr>
+<tr>
+<td title='Masters.GltsFeeMaster.test09_VerifyColumnFilterWithExport()'><b>test09_VerifyColumnFilterWithExport</b><br>Test class: Masters.GltsFeeMaster<br>Test method: 6. All Column Filter with Export Verification</td>
+<td></td>
+<td>17</td>
+<td>Masters.GltsFeeMaster@7770f470</td></tr>
+<tr>
+<td title='Masters.GltsFeeMaster.test06_VerifyPaginationNavigation()'><b>test06_VerifyPaginationNavigation</b><br>Test class: Masters.GltsFeeMaster<br>Test method: 3. Pagination Testing: Next, Previous, First & Last Page</td>
+<td></td>
+<td>6</td>
+<td>Masters.GltsFeeMaster@7770f470</td></tr>
+<tr>
+<td title='Masters.GltsFeeMaster.test04_EditFeeFreshData()'><b>test04_EditFeeFreshData</b><br>Test class: Masters.GltsFeeMaster<br>Test method: 2.1 Edit Fee with Fresh Data</td>
+<td></td>
+<td>12</td>
+<td>Masters.GltsFeeMaster@7770f470</td></tr>
+<tr>
+<td title='Masters.GltsFeeMaster.test08_VerifyAllColumnFilters()'><b>test08_VerifyAllColumnFilters</b><br>Test class: Masters.GltsFeeMaster<br>Test method: 5. All Column Filter Testing: Individual, Multiple & Clear</td>
+<td></td>
+<td>48</td>
+<td>Masters.GltsFeeMaster@7770f470</td></tr>
+<tr>
+<td title='Masters.GltsFeeMaster.test10_VerifySearchFunctionality()'><b>test10_VerifySearchFunctionality</b><br>Test class: Masters.GltsFeeMaster<br>Test method: 7. Search Functionality: Valid, Invalid, Partial, Case, Spaces & Reset</td>
+<td></td>
+<td>16</td>
+<td>Masters.GltsFeeMaster@7770f470</td></tr>
+<tr>
+<td title='Masters.GltsFeeMaster.test01_AddValidFee()'><b>test01_AddValidFee</b><br>Test class: Masters.GltsFeeMaster<br>Test method: 1.1 Add Fee with Valid Data</td>
+<td></td>
+<td>25</td>
+<td>Masters.GltsFeeMaster@7770f470</td></tr>
+</table><p>
+</body>
+</html>

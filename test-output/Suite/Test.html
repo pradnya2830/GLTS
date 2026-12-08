@@ -1,0 +1,354 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>42/1/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Oct 31 18:03:05 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>1264 seconds (1264077 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='Masters.DocumentMasters.test01_AddValidDocument()'><b>test01_AddValidDocument</b><br>Test class: Masters.DocumentMasters</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by By.xpath: //button[normalize-space()=&apos;New Document&apos;] to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[normalize-space()=&apos;New Document&apos;]&quot;}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 156.0.8078.74, chrome: {chromedriverVersion: 156.0.8078.80 (fb096c0011f9..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56952}, goog:processID: 13016, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56952/devtoo..., se:cdpVersion: 156.0.8078.74, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0f79c61dd80bb59a40aab7b146396d99
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at Masters.DocumentMasters.test01_AddValidDocument(DocumentMasters.java:45)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1853121167", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1853121167'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by By.xpath: //button[normalize-space()=&apos;New Document&apos;] to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[normalize-space()=&apos;New Document&apos;]&quot;}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 156.0.8078.74, chrome: {chromedriverVersion: 156.0.8078.80 (fb096c0011f9..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56952}, goog:processID: 13016, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56952/devtoo..., se:cdpVersion: 156.0.8078.74, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0f79c61dd80bb59a40aab7b146396d99
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at Masters.DocumentMasters.test01_AddValidDocument(DocumentMasters.java:45)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>15</td>
+<td>Masters.DocumentMasters@38102d01</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='Masters.CardMasters.test03_AddCardBlankField()'><b>test03_AddCardBlankField</b><br>Test class: Masters.CardMasters<br>Test method: Card Master - Blank: Submitting empty form displays validation error</td>
+<td></td>
+<td>23</td>
+<td>Masters.CardMasters@75db5df9</td></tr>
+<tr>
+<td title='Masters.DocumentMasters.test02_AddAlreadyExistingDocument()'><b>test02_AddAlreadyExistingDocument</b><br>Test class: Masters.DocumentMasters</td>
+<td></td>
+<td>9</td>
+<td>Masters.DocumentMasters@38102d01</td></tr>
+<tr>
+<td title='Masters.VendorMaster.test03_CreateVendor_BlankValidation()'><b>test03_CreateVendor_BlankValidation</b><br>Test class: Masters.VendorMaster</td>
+<td></td>
+<td>14</td>
+<td>Masters.VendorMaster@3af9c5b7</td></tr>
+<tr>
+<td title='Masters.Organization_location_msters.test01_AddValidOrganizationLocation()'><b>test01_AddValidOrganizationLocation</b><br>Test class: Masters.Organization_location_msters</td>
+<td></td>
+<td>24</td>
+<td>Masters.Organization_location_msters@c86b9e3</td></tr>
+<tr>
+<td title='Masters.SACcodeMasters.test01_AddValidSacCode()'><b>test01_AddValidSacCode</b><br>Test class: Masters.SACcodeMasters</td>
+<td></td>
+<td>25</td>
+<td>Masters.SACcodeMasters@ed7f8b4</td></tr>
+<tr>
+<td title='Masters.Country_Group_masters.test02_AlreadyExistingData()'><b>test02_AlreadyExistingData</b><br>Test class: Masters.Country_Group_masters<br>Test method: Country Group - Already Existing: Submitting existing group name is rejected</td>
+<td></td>
+<td>28</td>
+<td>Masters.Country_Group_masters@37883b97</td></tr>
+<tr>
+<td title='Masters.RequirementMaster.test02_AddAlreadyExistingRequirementPack()'><b>test02_AddAlreadyExistingRequirementPack</b><br>Test class: Masters.RequirementMaster</td>
+<td></td>
+<td>12</td>
+<td>Masters.RequirementMaster@6aaceffd</td></tr>
+<tr>
+<td title='Masters.Organization_location_msters.test03_AddBlankOrganizationLocation()'><b>test03_AddBlankOrganizationLocation</b><br>Test class: Masters.Organization_location_msters</td>
+<td></td>
+<td>9</td>
+<td>Masters.Organization_location_msters@c86b9e3</td></tr>
+<tr>
+<td title='Masters.Jurisdiction_master.test01_AddJurisdictionValid()'><b>test01_AddJurisdictionValid</b><br>Test class: Masters.Jurisdiction_master<br>Test method: Jurisdiction - Add: Creates a new jurisdiction and verifies in listing</td>
+<td></td>
+<td>26</td>
+<td>Masters.Jurisdiction_master@687e99d8</td></tr>
+<tr>
+<td title='Masters.GSTNTDSmasters.test01_AddValidGstRate()'><b>test01_AddValidGstRate</b><br>Test class: Masters.GSTNTDSmasters</td>
+<td></td>
+<td>18</td>
+<td>Masters.GSTNTDSmasters@4c309d4d</td></tr>
+<tr>
+<td title='Masters.Organization_location_msters.test02_AddAlreadyExistingOrganizationLocation()'><b>test02_AddAlreadyExistingOrganizationLocation</b><br>Test class: Masters.Organization_location_msters</td>
+<td></td>
+<td>24</td>
+<td>Masters.Organization_location_msters@c86b9e3</td></tr>
+<tr>
+<td title='Masters.BankMasters.test01_AddBankValid()'><b>test01_AddBankValid</b><br>Test class: Masters.BankMasters<br>Test method: Bank Master - Add: Creates a new bank and verifies in listing</td>
+<td></td>
+<td>25</td>
+<td>Masters.BankMasters@10aa41f2</td></tr>
+<tr>
+<td title='Masters.VendorMaster.test02_CreateVendor_DuplicateValidation()'><b>test02_CreateVendor_DuplicateValidation</b><br>Test class: Masters.VendorMaster</td>
+<td></td>
+<td>54</td>
+<td>Masters.VendorMaster@3af9c5b7</td></tr>
+<tr>
+<td title='Masters.DocumentMasters.test03_AddBlankDocument()'><b>test03_AddBlankDocument</b><br>Test class: Masters.DocumentMasters</td>
+<td></td>
+<td>7</td>
+<td>Masters.DocumentMasters@38102d01</td></tr>
+<tr>
+<td title='Masters.workflowMaster.test03_AddBlankWorkflow()'><b>test03_AddBlankWorkflow</b><br>Test class: Masters.workflowMaster</td>
+<td></td>
+<td>12</td>
+<td>Masters.workflowMaster@757277dc</td></tr>
+<tr>
+<td title='Masters.SLAMaster.test04_AddBlankSla()'><b>test04_AddBlankSla</b><br>Test class: Masters.SLAMaster</td>
+<td></td>
+<td>12</td>
+<td>Masters.SLAMaster@e4487af</td></tr>
+<tr>
+<td title='Masters.GSTNTDSmasters.test04_AddValidTdsSection()'><b>test04_AddValidTdsSection</b><br>Test class: Masters.GSTNTDSmasters</td>
+<td></td>
+<td>23</td>
+<td>Masters.GSTNTDSmasters@4c309d4d</td></tr>
+<tr>
+<td title='Masters.CardMasters.test02_AddCardAlreadyExisting()'><b>test02_AddCardAlreadyExisting</b><br>Test class: Masters.CardMasters<br>Test method: Card Master - Already Existing: Submitting existing card name is rejected</td>
+<td></td>
+<td>24</td>
+<td>Masters.CardMasters@75db5df9</td></tr>
+<tr>
+<td title='Masters.Jurisdiction_master.test03_AddJurisdictionBlankField()'><b>test03_AddJurisdictionBlankField</b><br>Test class: Masters.Jurisdiction_master<br>Test method: Jurisdiction - Blank: Submitting empty form displays validation error</td>
+<td></td>
+<td>23</td>
+<td>Masters.Jurisdiction_master@687e99d8</td></tr>
+<tr>
+<td title='Masters.Country_Group_masters.test03_EmptyFieldValidation()'><b>test03_EmptyFieldValidation</b><br>Test class: Masters.Country_Group_masters<br>Test method: Country Group - Empty Field: Submitting blank form displays validations</td>
+<td></td>
+<td>23</td>
+<td>Masters.Country_Group_masters@37883b97</td></tr>
+<tr>
+<td title='Masters.SACcodeMasters.test02_AddAlreadyExistingSacCode()'><b>test02_AddAlreadyExistingSacCode</b><br>Test class: Masters.SACcodeMasters</td>
+<td></td>
+<td>24</td>
+<td>Masters.SACcodeMasters@ed7f8b4</td></tr>
+<tr>
+<td title='Masters.GltsFeeMaster.test02_AddAlreadyExistingFee()'><b>test02_AddAlreadyExistingFee</b><br>Test class: Masters.GltsFeeMaster</td>
+<td></td>
+<td>24</td>
+<td>Masters.GltsFeeMaster@37271612</td></tr>
+<tr>
+<td title='Masters.GltsFeeMaster.test03_AddBlankFee()'><b>test03_AddBlankFee</b><br>Test class: Masters.GltsFeeMaster</td>
+<td></td>
+<td>11</td>
+<td>Masters.GltsFeeMaster@37271612</td></tr>
+<tr>
+<td title='Masters.CardMasters.test01_AddCardValid()'><b>test01_AddCardValid</b><br>Test class: Masters.CardMasters<br>Test method: Card Master - Add: Creates a new card and verifies in listing</td>
+<td></td>
+<td>25</td>
+<td>Masters.CardMasters@75db5df9</td></tr>
+<tr>
+<td title='Masters.Jurisdiction_master.test02_AddJurisdictionAlreadyExisting()'><b>test02_AddJurisdictionAlreadyExisting</b><br>Test class: Masters.Jurisdiction_master<br>Test method: Jurisdiction - Already Existing: Submitting existing jurisdiction is rejected</td>
+<td></td>
+<td>24</td>
+<td>Masters.Jurisdiction_master@687e99d8</td></tr>
+<tr>
+<td title='Masters.BankMasters.test02_AddBankAlreadyExisting()'><b>test02_AddBankAlreadyExisting</b><br>Test class: Masters.BankMasters<br>Test method: Bank Master - Already Existing: Submitting existing bank name is rejected</td>
+<td></td>
+<td>24</td>
+<td>Masters.BankMasters@10aa41f2</td></tr>
+<tr>
+<td title='Masters.SACcodeMasters.test03_AddBlankSacCode()'><b>test03_AddBlankSacCode</b><br>Test class: Masters.SACcodeMasters</td>
+<td></td>
+<td>11</td>
+<td>Masters.SACcodeMasters@ed7f8b4</td></tr>
+<tr>
+<td title='Masters.RequirementMaster.test01_AddValidRequirementPack()'><b>test01_AddValidRequirementPack</b><br>Test class: Masters.RequirementMaster</td>
+<td></td>
+<td>16</td>
+<td>Masters.RequirementMaster@6aaceffd</td></tr>
+<tr>
+<td title='Masters.SLAMaster.test02_CreateSla_MarineApplications_DuplicateValidation()'><b>test02_CreateSla_MarineApplications_DuplicateValidation</b><br>Test class: Masters.SLAMaster</td>
+<td></td>
+<td>25</td>
+<td>Masters.SLAMaster@e4487af</td></tr>
+<tr>
+<td title='Masters.SLAMaster.test03_EditSla_MarineApplications()'><b>test03_EditSla_MarineApplications</b><br>Test class: Masters.SLAMaster</td>
+<td></td>
+<td>21</td>
+<td>Masters.SLAMaster@e4487af</td></tr>
+<tr>
+<td title='Masters.GltsFeeMaster.test01_AddValidFee()'><b>test01_AddValidFee</b><br>Test class: Masters.GltsFeeMaster</td>
+<td></td>
+<td>34</td>
+<td>Masters.GltsFeeMaster@37271612</td></tr>
+<tr>
+<td title='Masters.GSTNTDSmasters.test05_AddAlreadyExistingTdsSection()'><b>test05_AddAlreadyExistingTdsSection</b><br>Test class: Masters.GSTNTDSmasters</td>
+<td></td>
+<td>15</td>
+<td>Masters.GSTNTDSmasters@4c309d4d</td></tr>
+<tr>
+<td title='Masters.VendorMaster.test01_CreateVendor_WithFreshData()'><b>test01_CreateVendor_WithFreshData</b><br>Test class: Masters.VendorMaster</td>
+<td></td>
+<td>61</td>
+<td>Masters.VendorMaster@3af9c5b7</td></tr>
+<tr>
+<td title='Masters.workflowMaster.test02_AddAlreadyExistingWorkflow()'><b>test02_AddAlreadyExistingWorkflow</b><br>Test class: Masters.workflowMaster</td>
+<td></td>
+<td>13</td>
+<td>Masters.workflowMaster@757277dc</td></tr>
+<tr>
+<td title='Masters.GSTNTDSmasters.test02_AddAlreadyExistingGstRate()'><b>test02_AddAlreadyExistingGstRate</b><br>Test class: Masters.GSTNTDSmasters</td>
+<td></td>
+<td>13</td>
+<td>Masters.GSTNTDSmasters@4c309d4d</td></tr>
+<tr>
+<td title='Masters.BankMasters.test03_AddBankBlankField()'><b>test03_AddBankBlankField</b><br>Test class: Masters.BankMasters<br>Test method: Bank Master - Blank: Submitting empty form displays validation error</td>
+<td></td>
+<td>23</td>
+<td>Masters.BankMasters@10aa41f2</td></tr>
+<tr>
+<td title='Masters.GSTNTDSmasters.test03_AddBlankGstRate()'><b>test03_AddBlankGstRate</b><br>Test class: Masters.GSTNTDSmasters</td>
+<td></td>
+<td>11</td>
+<td>Masters.GSTNTDSmasters@4c309d4d</td></tr>
+<tr>
+<td title='Masters.GSTNTDSmasters.test06_AddBlankTdsSection()'><b>test06_AddBlankTdsSection</b><br>Test class: Masters.GSTNTDSmasters</td>
+<td></td>
+<td>13</td>
+<td>Masters.GSTNTDSmasters@4c309d4d</td></tr>
+<tr>
+<td title='Masters.Country_Group_masters.test01_ValidDataCreation()'><b>test01_ValidDataCreation</b><br>Test class: Masters.Country_Group_masters<br>Test method: Country Group - Valid Data: Creates new group and verifies in listing</td>
+<td></td>
+<td>28</td>
+<td>Masters.Country_Group_masters@37883b97</td></tr>
+<tr>
+<td title='Masters.RequirementMaster.test03_AddBlankRequirementPack()'><b>test03_AddBlankRequirementPack</b><br>Test class: Masters.RequirementMaster</td>
+<td></td>
+<td>7</td>
+<td>Masters.RequirementMaster@6aaceffd</td></tr>
+<tr>
+<td title='Masters.SLAMaster.test01_CreateSla_WithFreshData()'><b>test01_CreateSla_WithFreshData</b><br>Test class: Masters.SLAMaster</td>
+<td></td>
+<td>26</td>
+<td>Masters.SLAMaster@e4487af</td></tr>
+<tr>
+<td title='Masters.workflowMaster.test01_AddValidWorkflow()'><b>test01_AddValidWorkflow</b><br>Test class: Masters.workflowMaster</td>
+<td></td>
+<td>19</td>
+<td>Masters.workflowMaster@757277dc</td></tr>
+</table><p>
+</body>
+</html>
